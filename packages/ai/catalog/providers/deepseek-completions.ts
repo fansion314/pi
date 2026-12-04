@@ -24,7 +24,8 @@ export default defineProvider({
 		},
 	},
 	finalize: (model) => {
-		if (model.id === "deepseek-v4-pro") {
+		// Flash preserves later system messages in place. V4 Pro moves them into the leading prompt.
+		if (model.id === "deepseek-flash") {
 			mergeCompat(model as Model<"openai-completions">, { supportsMidConvoSystemMessages: true });
 		}
 	},

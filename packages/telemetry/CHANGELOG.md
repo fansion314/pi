@@ -6,6 +6,12 @@
 
 - Expose telemetry source entry points for source-condition workspace tests before building package outputs.
 
+## [1.8.0] - 2026-12-03
+
+## [1.7.0] - 2026-11-27
+
+## [1.6.1] - 2026-11-25
+
 ## [1.6.0] - 2026-11-20
 
 ## [1.5.2] - 2026-11-10
